@@ -1,19 +1,19 @@
 # NSE end-of-day watchlist
 
-Updated 19 Dec 2026, 02:33 IST · latest trading day **2026-12-18**
+Updated 22 Dec 2026, 03:20 IST · latest trading day **2026-12-21**
 
 | Stock | Close | Chg % | Deliv % | Date | Source |
 |---|---:|---:|---:|---|---|
-| RELIANCE | 1,246.00 | 0.16 | 59.2 | 2026-12-18 | NSE full |
-| HDFCBANK | 876.45 | -0.12 | 64.5 | 2026-12-18 | NSE full |
-| TCS | 2,540.00 | 1.80 | 58.6 | 2026-12-18 | NSE full |
-| INFY | 1,098.90 | 0.34 | 50.1 | 2026-12-18 | NSE full |
-| ICICIBANK | 1,636.30 | -1.40 | 70.9 | 2026-12-18 | NSE full |
-| SBIN | 1,112.00 | 2.70 | 52.0 | 2026-12-18 | NSE full |
-| ITC | 305.00 | 0.20 | 70.6 | 2026-12-18 | NSE full |
-| LT | 4,324.80 | 0.81 | 63.5 | 2026-12-18 | NSE full |
-| NIFTY 50 | 25,728.55 | 0.27 |  | 2026-12-18 | NSE index |
-| NIFTY BANK | 63,909.60 | 0.52 |  | 2026-12-18 | NSE index |
+| RELIANCE | 1,235.50 | -0.84 | 64.7 | 2026-12-21 | NSE full |
+| HDFCBANK | 868.45 | -0.91 | 65.1 | 2026-12-21 | NSE full |
+| TCS | 2,513.70 | -1.04 | 46.0 | 2026-12-21 | NSE full |
+| INFY | 1,115.00 | 1.47 | 36.5 | 2026-12-21 | NSE full |
+| ICICIBANK | 1,624.40 | -0.73 | 69.8 | 2026-12-21 | NSE full |
+| SBIN | 1,083.00 | -2.61 | 56.0 | 2026-12-21 | NSE full |
+| ITC | 301.00 | -1.31 | 56.7 | 2026-12-21 | NSE full |
+| LT | 4,290.00 | -0.80 | 63.8 | 2026-12-21 | NSE full |
+| NIFTY 50 | 25,562.55 | -0.65 |  | 2026-12-21 | NSE index |
+| NIFTY BANK | 62,906.95 | -1.57 |  | 2026-12-21 | NSE index |
 
 ⚠ = older than the latest day (that source had not published yet)
 
@@ -21,9 +21,9 @@ Updated 19 Dec 2026, 02:33 IST · latest trading day **2026-12-18**
 
 | Source | Result | Date | Detail |
 |---|---|---|---|
-| NSE full file (delivery %) | ✅ | 2026-12-18 | 8 of 8 stocks |
-| NSE daily file (new format) | ✅ | 2026-12-18 | 8 of 8 stocks |
-| BSE daily file | ✅ | 2026-12-18 | 8 of 8 stocks |
-| NSE index file | ✅ | 2026-12-18 | 2 of 2 indices |
+| NSE full file (delivery %) | ✅ | 2026-12-21 | 8 of 8 stocks |
+| NSE daily file (new format) | ✅ | 2026-12-21 | 8 of 8 stocks |
+| BSE daily file | ✅ | 2026-12-21 | 8 of 8 stocks |
+| NSE index file | ✅ | 2026-12-21 | 2 of 2 indices |
 
 To change stocks, edit `watchlist.txt` in this repository.
