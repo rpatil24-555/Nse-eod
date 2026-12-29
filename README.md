@@ -1,6 +1,6 @@
 # NSE end-of-day watchlist
 
-Updated 29 Dec 2026, 05:00 IST · latest trading day **2026-12-28**
+Updated 29 Dec 2026, 06:28 IST · latest trading day **2026-12-28**
 
 | Stock | Close | Chg % | Deliv % | Date | Source |
 |---|---:|---:|---:|---|---|
